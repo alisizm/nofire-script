@@ -1,7 +1,5 @@
 # 🔥 Alisizm NoFire
 
-![License](https://img.shields.io/badge/License-Free-green?style=flat-square)
-[![FiveM](https://img.shields.io/badge/Platform-FiveM-orange?style=flat-square)](https://fivem.net/)
 [![Framework](https://img.shields.io/badge/Framework-QBCore%20%7C%20ESX%20%7C%20Qbox-blue?style=flat-square)](#)
 [![Download](https://img.shields.io/badge/Download-Free-success?style=flat-square)](https://alisizm.tebex.io/package/7476352)
 [![Tebex](https://img.shields.io/badge/Tebex-Store-purple?style=flat-square)](https://alisizm.tebex.io/package)
