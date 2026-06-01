@@ -2,7 +2,7 @@
 
 [![Framework](https://img.shields.io/badge/Framework-QBCore%20%7C%20ESX%20%7C%20Qbox-blue?style=flat-square)](#)
 [![Download](https://img.shields.io/badge/Download-Free-success?style=flat-square)](https://alisizm.tebex.io/package/7476352)
-[![Tebex](https://img.shields.io/badge/Tebex-Store-purple?style=flat-square)](https://alisizm.tebex.io/package)
+[![Tebex](https://img.shields.io/badge/Tebex-Store-purple?style=flat-square)](https://alisizm.tebex.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-Alisizm-red?style=flat-square)](https://www.youtube.com/@Alisizmsc)
 
 A lightweight and highly optimized FiveM resource that automatically extinguishes fires and protects players from fire damage.
